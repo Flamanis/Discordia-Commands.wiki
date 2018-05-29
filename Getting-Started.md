@@ -18,6 +18,7 @@ This can be done one of three ways:
 
 Once any of these actions are performed, the handler starts reading messages and can start accepting commands.
 
+Although I do recommend setting a prefix.
 
 But wait, we never set up commands? Well, there's a couple of ways to set up commands.
 
