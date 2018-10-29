@@ -1,6 +1,20 @@
-# Command
+# Methods
 
-Properties | Type | Description
+Method | Parameters | Function
+---- | ---- | ----
+AddAliases | String/String Table | Adds a list of aliases to the command, updating the manager if there are no duplicates.
+RemoveAliases | String/String Table | Removes a list of aliases from the command, updating the manager if any were actually removed.
+SetDescription | String | Sets the description of the command. Useful for help commands.
+SetLongDescription | String | Sets the long description of the command. Useful for help commands.
+SetUsage | String | Sets the usage of the command. Useful for help commands.
+SetParameterOptions | ParameterOptions Table | Sets individual parameter options. References specific parameters using the key, can reference by name or position.
+AddPreconditions | PreconditionOptions Table | Adds specified preconditions with args to the command.
+
+
+
+# Properties
+
+Property | Type | Description
 ---------- | ---- | -----------
 name | String | The name of the command
 func | Function | The function to run when the command is called
