@@ -1,5 +1,6 @@
 # Methods
 Every method returns the Command itself, allowing you to chain calls in one line.
+
 Method | Parameters | Function
 ---- | ---- | ----
 AddAliases | String/String Table | Adds a list of aliases to the command, updating the manager if there are no duplicates.
@@ -7,6 +8,7 @@ RemoveAliases | String/String Table | Removes a list of aliases from the command
 SetDescription | String | Sets the description of the command. Useful for help commands.
 SetLongDescription | String | Sets the long description of the command. Useful for help commands.
 SetUsage | String | Sets the usage of the command. Useful for help commands.
+SetIgnoreCase | Bool | Sets the case sensitivity of the command, updating the module if changed. 
 SetParameterOptions | ParameterOptions Table | Sets individual parameter options. References specific parameters using the key, can reference by name or position.
 AddPreconditions | PreconditionOptions Table | Adds specified preconditions with args to the command.
 
@@ -25,10 +27,8 @@ longDescription | String | Long description for the command
 usage | String | Usage note
 preconditions | PreconditionOptions Table | List of preconditions to check before running command
 optionalParams | Bool | Defaults all parameters optional. Defaults to false
-optionalParameters | ^ | ^
 runoff | Bool | Can arguments provided exceed arguments in command. Automatically set to true if you use varags (...)
 params | ParameterOptions Table | Table of parameter options. Choose specific parameters by name or position.
-parameters | ^ | ^
 
 
 
