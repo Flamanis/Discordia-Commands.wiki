@@ -1,5 +1,5 @@
 # Methods
-
+Every method returns the Command itself, allowing you to chain calls in one line.
 Method | Parameters | Function
 ---- | ---- | ----
 AddAliases | String/String Table | Adds a list of aliases to the command, updating the manager if there are no duplicates.
@@ -52,7 +52,7 @@ remainder | Bool | Will this parameter capture the remainder of the text? LAST P
 
 If you use a string, you can't provide args.
 
-You can also set the keys of the different options below to their positional index instead (1,2,3)
+You can also set the keys of the different options below to their positional index instead (1,2)
 
 Name | Type | Description
 ---- | ---- | ---------- 
